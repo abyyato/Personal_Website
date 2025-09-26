@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+    <h1>Student Form</h1>
+
+    <form>
+
+        Full Name (Surname/First Name/Middle Initial): <input type="text" name="fullname"><br><br>
+
+        Student ID: <input type="text" name="studentid"><br><br>
+
+        Email Address: <input type="email" name="email"><br><br>
+
+        Date of Birth (dd/mm/yy): <input type="text" name="dob"><br><br>
+
+        Gender: <br>
+        <input type="radio" name="gender"> Male <br>
+        <input type="radio" name="gender"> Female <br>
+        <input type="radio" name="gender"> Other (Please state it.): 
+        <input type="text" name="gender_other"><br><br>
+
+        Course: <br>
+        <select name="course">
+            <option>Bachelor of Science in Computer Science</option>
+            <option>Bachelor of Science in Information Technology</option>
+            <option>Bachelor in Library and Information Science</option>
+        </select>
+        <br><br>
+
+        Year Level: <br>
+        <select name="year">
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+        <br><br>
+
+        Hobbies: <br>
+        <input type="checkbox" name="hobbies"> Reading <br>
+        <input type="checkbox" name="hobbies"> Sports <br>
+        <input type="checkbox" name="hobbies"> Music <br>
+        <input type="checkbox" name="hobbies"> Gaming <br>
+        <input type="checkbox" name="hobbies"> Others (Please state it.): 
+        <input type="text" name="hobbies_other"><br><br>
+
+        Upload Profile Picture: <br>
+        <input type="file" name="profilepic"><br><br>
+
+        <div align="center">
+            <input type="submit" value="Submit" style="padding: 10px 20px; font-size: 15px;">
+        </div>
+    </form>
+
+</body>
+</html>
